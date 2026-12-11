@@ -174,3 +174,6 @@ html:lang(ja) .closing h2,html:lang(zh) .closing h2,html:lang(ko) .closing h2{fo
 .release-note strong{flex:none;color:var(--accent)}
 .release-note span{min-width:0}
 @media(max-width:600px){.release-note{padding:18px}.release-note p{display:block}.release-note strong{display:block;margin-block-end:6px}}
+
+.physics-lesson-links{display:flex;flex-wrap:wrap;gap:.45rem 1.25rem;margin-block-start:1.4rem}
+.physics-lesson-links a{color:var(--ink);text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
