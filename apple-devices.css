@@ -20,3 +20,17 @@ body:not(.type-game) .hero-art .app-frame.apple-device{
   body:not(.type-game) .hero-art{height:560px}
   body:not(.type-game) .hero-art .app-frame.apple-device{width:250px;max-width:calc(100% - 10px)}
 }
+
+/* Fit the complete portrait thumbnail within the existing gallery height. */
+.screen-grid .screen-trigger > img {
+  width: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+/* Keep the zoom control attached to the fitted thumbnail. */
+.screen-grid .screen-trigger {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
